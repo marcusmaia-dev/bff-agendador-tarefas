@@ -15,6 +15,7 @@ import org.springframework.web.bind.annotation.*;
 @FeignClient(name = "notificacao", url = "${notificacao.url}")
 public interface EmailClient {
 
+    @PostMapping
     Void enviarEmail(@RequestBody TarefasDTOResponse dto);
 }
 
